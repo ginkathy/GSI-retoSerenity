@@ -1,0 +1,10 @@
+CONCLUSIONES:
+-------------
+
+1. Se logró automatizar satisfactoriamente el flujo completo de compra en el sitio Demoblaze, cubriendo desde la selección de productos hasta la confirmación de la compra.
+
+2. Durante el proceso se detectaron desafíos técnicos típicos de automatización web:
+   - Algunos elementos del sitio no tienen identificadores únicos, lo cual obliga al uso de selectores alternativos o rutas XPath más específicas.
+   - Se requirieron esperas explícitas en algunos pasos debido a la carga dinámica del contenido.
+
+3. Los reportes generados por Serenity resultan muy útiles para visualizar la trazabilidad de cada paso ejecutado, facilitando el análisis de fallos en caso de errores.
